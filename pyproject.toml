@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prahari"
+version = "1.0.0"
+description = "Find SQL injection, traversal, RCE, SSRF and scanner activity in web access logs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sushanth Kasturi" }]
+dependencies = []
+
+[project.scripts]
+prahari = "prahari.cli:main"
+
+[tool.setuptools]
+packages = ["prahari"]
